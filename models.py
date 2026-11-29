@@ -6,12 +6,12 @@ class Sex(Enum):
     F = "F"
 
 class InheritanceType(Enum):
-    Autosomal_dominant = "Аутосомно-доминантный тип"
-    Autosomal_recessive = "Аутосомно-рецессивный тип"
-    X_linked_dominant = "X-сцепленный доминантный тип"
-    X_linked_recessive = "X-сцепленный рецессивный тип"
-    Mitochondrial = "Митохондриальный тип"
-    Y-linked = "Y-сцепленный тип"
+    AUTOSOMAL_DOMINANT = "Аутосомно-доминантный"
+    AUTOSOMAL_RECESSIVE = "Аутосомно-рецессивный"
+    X_LINKED_DOMINANT = "X-сцепленный доминантный"
+    X_LINKED_RECESSIVE = "X-сцепленный рецессивный"
+    Y_LINKED = "Y-сцепленный"
+    MITOCHONDRIAL = "Митохондриальный"
 
 @dataclass
 class Person:
@@ -25,9 +25,9 @@ class Person:
 @dataclass
 class Family:
     id: str
-    parent1_id = str
-    parent2_id = str
-    children_ids = list[str] = field(default_factory=list)
+    parent1_id: str
+    parent2_id: str
+    children_ids: list[str] = field(default_factory=list)
 
 @dataclass
 class Pedigree:
