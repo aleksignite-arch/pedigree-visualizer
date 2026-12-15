@@ -62,5 +62,4 @@ def analyze(pedigree: Pedigree) -> dict:
     return {
         "possible_modes": possible,
         "best_mode": possible[0] if len(possible) == 1 else None,
-        "evidence": _build_evidence(pedigree, possible)
     }

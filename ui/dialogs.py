@@ -5,8 +5,8 @@ from PyQt6.QtWidgets import QCheckBox, QDialogButtonBox, QListWidget, QListWidge
 from PyQt6.QtWidgets import QLabel, QPlainTextEdit
 from PyQt6.QtCore import Qt
 
-from models.person import Person, Sex
-from models.family import Family
+from models import Person, Sex
+from models import Family
 
 class PersonDialog(QDialog):
     def __init__(self, parent=None, person: Person | None = None):

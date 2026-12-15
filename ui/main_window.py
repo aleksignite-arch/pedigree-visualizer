@@ -8,8 +8,8 @@ from PyQt6.QtWidgets import  QPushButton, QTableWidget, QTableWidgetItem
 from PyQt6.QtWidgets import QLabel, QMessageBox, QHeaderView
 from PyQt6.QtGui import QPixmap
 from PyQt6.QtCore import Qt
-from models.pedigree import Pedigree
-from models.person import Sex
+from models import Pedigree
+from models import Sex
 from services.visualizer import render_pedigree
 
 from ui.dialogs import PersonDialog, FamilyDialog
